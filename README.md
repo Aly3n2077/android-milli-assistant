@@ -1,6 +1,6 @@
 <img src="http://mitappsisle.com/media/store_icon.png" alt="Developer Assistant icon" width="160px" height="160px"/>
 
-# Developer Assistant for Android
+# MIllI Assistant for glackon
 A tool for Android developers, testers and designers. Allows to inspect elements, layout, style, translations - directly on mobile devices.
 
 1. Download from [Google Play](https://play.google.com/store/apps/details?id=com.mitappsisle.milliassistant).
